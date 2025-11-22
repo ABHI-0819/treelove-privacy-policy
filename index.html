@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TreeLov Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #F8F4E3 0%, #e8dfc7 100%);
+            color: #1B1B1B;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, #00473C 0%, #1C665A 50%, #63B27F 100%);
+            padding: 80px 20px 120px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="2" fill="rgba(255,255,255,0.1)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-icon {
+            width: 100px;
+            height: 100px;
+            margin: 0 auto 24px;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .hero-content h1 {
+            color: #FFFFFF;
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .hero-content .subtitle {
+            color: rgba(255, 255, 255, 0.95);
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        .hero-content .date {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 15px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: -60px auto 0;
+            padding: 0 20px 80px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .intro-card {
+            background: #FFFFFF;
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: 0 20px 60px rgba(0, 71, 60, 0.15);
+            margin-bottom: 48px;
+            border-top: 4px solid #63B27F;
+        }
+
+        .intro-card p {
+            font-size: 18px;
+            color: #4F4F4F;
+            line-height: 1.8;
+            text-align: center;
+        }
+
+        .section-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 24px;
+            margin-bottom: 48px;
+        }
+
+        .section-card {
+            background: #FFFFFF;
+            padding: 32px;
+            border-radius: 20px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-left: 4px solid;
+        }
+
+        .section-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 24px;
+        }
+
+        .section-icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 16px;
+            font-size: 32px;
+            flex-shrink: 0;
+        }
+
+        .section-title {
+            font-size: 22px;
+            font-weight: 700;
+            color: #1B1B1B;
+        }
+
+        .section-content {
+            font-size: 15px;
+            color: #4F4F4F;
+            line-height: 1.7;
+        }
+
+        .section-content p {
+            margin-bottom: 14px;
+        }
+
+        .section-content ul {
+            list-style: none;
+            padding-left: 0;
+            margin: 16px 0;
+        }
+
+        .section-content ul li {
+            padding: 8px 0 8px 28px;
+            position: relative;
+        }
+
+        .section-content ul li:before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #63B27F;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .check-item {
+            color: #2E7D32;
+            font-weight: 600;
+            padding: 10px 16px;
+            margin: 10px 0;
+            background: rgba(46, 125, 50, 0.05);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+        }
+
+        .check-item:before {
+            content: "✓";
+            margin-right: 12px;
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .highlight-section {
+            background: #FFFFFF;
+            padding: 48px;
+            border-radius: 24px;
+            margin-bottom: 32px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .highlight-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 6px;
+            height: 100%;
+        }
+
+        .highlight-section.green::before {
+            background: linear-gradient(180deg, #2E7D32 0%, #63B27F 100%);
+        }
+
+        .highlight-section.primary::before {
+            background: linear-gradient(180deg, #00473C 0%, #1C665A 100%);
+        }
+
+        .highlight-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 24px;
+        }
+
+        .highlight-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 16px;
+        }
+
+        .highlight-title {
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        .highlight-content {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #4F4F4F;
+        }
+
+        .highlight-content ul {
+            list-style: none;
+            padding-left: 0;
+            margin: 20px 0;
+        }
+
+        .highlight-content ul li {
+            padding: 10px 0 10px 32px;
+            position: relative;
+        }
+
+        .highlight-content ul li:before {
+            content: "✦";
+            position: absolute;
+            left: 0;
+            font-size: 18px;
+        }
+
+        .green .highlight-icon {
+            background: rgba(46, 125, 50, 0.1);
+            color: #2E7D32;
+        }
+
+        .green .highlight-title {
+            color: #2E7D32;
+        }
+
+        .green ul li:before {
+            color: #2E7D32;
+        }
+
+        .primary .highlight-icon {
+            background: rgba(0, 71, 60, 0.1);
+            color: #00473C;
+        }
+
+        .primary .highlight-title {
+            color: #00473C;
+        }
+
+        .primary ul li:before {
+            color: #00473C;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, #FFB703 0%, #FFDE5A 100%);
+            padding: 48px;
+            border-radius: 24px;
+            text-align: center;
+            margin-bottom: 48px;
+            box-shadow: 0 8px 32px rgba(255, 183, 3, 0.3);
+        }
+
+        .cta-section h3 {
+            font-size: 28px;
+            color: #1B1B1B;
+            margin-bottom: 12px;
+        }
+
+        .cta-section p {
+            font-size: 16px;
+            color: #4F4F4F;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #8D8D8D;
+            font-size: 15px;
+        }
+
+        .footer-divider {
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, #00473C, #63B27F);
+            margin: 0 auto 20px;
+            border-radius: 2px;
+        }
+
+        @media (max-width: 768px) {
+            .hero-section {
+                padding: 60px 20px 100px;
+            }
+
+            .hero-content h1 {
+                font-size: 36px;
+            }
+
+            .container {
+                padding: 0 16px 60px;
+            }
+
+            .intro-card {
+                padding: 28px;
+            }
+
+            .section-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .highlight-section {
+                padding: 32px 24px;
+            }
+
+            .cta-section {
+                padding: 32px 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <div class="hero-content">
+            <div class="hero-icon">🌳</div>
+            <h1>Privacy Policy</h1>
+            <p class="subtitle">Your Privacy Matters to Us</p>
+            <p class="date" id="lastUpdated"></p>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Introduction -->
+        <div class="intro-card">
+            <p>TreeLov is a tree-plantation,maintenance and monitoring app. We respect your privacy and keep your data safe. This Privacy Policy explains what we collect, why we collect it, and how we use it.</p>
+        </div>
+
+        <!-- Sections Grid -->
+        <div class="section-grid">
+            <!-- Location -->
+            <div class="section-card" style="border-left-color: #63B27F;">
+                <div class="section-header">
+                    <div class="section-icon" style="background: rgba(99, 178, 127, 0.1); color: #63B27F;">📍</div>
+                    <h2 class="section-title">Location</h2>
+                </div>
+                <div class="section-content">
+                    <p><strong>We only use your location to:</strong></p>
+                    <ul>
+                        <li>Mark the exact place where a tree is planted</li>
+                        <li>Show your tree on the map</li>
+                        <li>Help field workers confirm plantation or maintenance tasks</li>
+                    </ul>
+                    <div class="check-item">We do NOT track your location in the background</div>
+                    <div class="check-item">We do NOT share your location with anyone</div>
+                </div>
+            </div>
+
+            <!-- Camera -->
+            <div class="section-card" style="border-left-color: #FFB703;">
+                <div class="section-header">
+                    <div class="section-icon" style="background: rgba(255, 183, 3, 0.1); color: #FFB703;">📷</div>
+                    <h2 class="section-title">Camera / Photos</h2>
+                </div>
+                <div class="section-content">
+                    <p><strong>We use the camera only when you:</strong></p>
+                    <ul>
+                        <li>Take a photo of a planted tree</li>
+                        <li>Upload images for monitoring or grievance</li>
+                    </ul>
+                    <div class="check-item">We never access your gallery without asking</div>
+                    <div class="check-item">We do NOT use your photos for anything else</div>
+                </div>
+            </div>
+
+            <!-- Notifications -->
+            <div class="section-card" style="border-left-color: #8ECAE6;">
+                <div class="section-header">
+                    <div class="section-icon" style="background: rgba(142, 202, 230, 0.1); color: #8ECAE6;">🔔</div>
+                    <h2 class="section-title">Notifications</h2>
+                </div>
+                <div class="section-content">
+                    <p><strong>We send notifications for:</strong></p>
+                    <ul>
+                        <li>Task updates</li>
+                        <li>Plantation, maintenance and monitoring reminders</li>
+                        <li>Status changes</li>
+                    </ul>
+                    <p style="margin-top: 16px; font-weight: 600;">You can turn notifications off anytime.</p>
+                </div>
+            </div>
+
+            <!-- Account -->
+            <div class="section-card" style="border-left-color: #00473C;">
+                <div class="section-header">
+                    <div class="section-icon" style="background: rgba(0, 71, 60, 0.1); color: #00473C;">👤</div>
+                    <h2 class="section-title">Account Information</h2>
+                </div>
+                <div class="section-content">
+                    <p><strong>We store basic details you provide during login:</strong></p>
+                    <ul>
+                        <li>Name</li>
+                        <li>Phone number</li>
+                        <li>Email (if used)</li>
+                    </ul>
+                    <p style="margin-top: 16px;">This is only used to manage your profile and tasks.</p>
+                </div>
+            </div>
+
+            <!-- Device -->
+            <div class="section-card" style="border-left-color: #387A58;">
+                <div class="section-header">
+                    <div class="section-icon" style="background: rgba(56, 122, 88, 0.1); color: #387A58;">📱</div>
+                    <h2 class="section-title">Device Information</h2>
+                </div>
+                <div class="section-content">
+                    <p>We store your device token to send notifications.</p>
+                    <p style="font-weight: 600; margin-top: 12px;">This is safe and NOT shared with any third-party.</p>
+                </div>
+            </div>
+
+            <!-- Changes -->
+            <div class="section-card" style="border-left-color: #8D8D8D;">
+                <div class="section-header">
+                    <div class="section-icon" style="background: rgba(141, 141, 141, 0.1); color: #8D8D8D;">🔄</div>
+                    <h2 class="section-title">Policy Updates</h2>
+                </div>
+                <div class="section-content">
+                    <p>If we update this policy, we will notify you inside the app.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- How We Use Data -->
+        <div class="highlight-section green">
+            <div class="highlight-header">
+                <div class="highlight-icon">🛡️</div>
+                <h3 class="highlight-title">How We Use Your Data</h3>
+            </div>
+            <div class="highlight-content">
+                <p><strong>We use your data only for:</strong></p>
+                <ul>
+                    <li>Managing plantations, maintenance and monitoring</li>
+                    <li>Assigning tasks to field workers</li>
+                    <li>Improving the app experience</li>
+                    <li>Providing support if needed</li>
+                </ul>
+                <p style="margin-top: 24px; font-size: 18px; font-weight: 700; color: #2E7D32;">
+                    We NEVER sell, rent, or share your data with third parties.
+                </p>
+            </div>
+        </div>
+
+        <!-- Data Security -->
+        <div class="highlight-section primary">
+            <div class="highlight-header">
+                <div class="highlight-icon">🔐</div>
+                <h3 class="highlight-title">Data Security</h3>
+            </div>
+            <div class="highlight-content">
+                <p>We use secure methods to protect your data.</p>
+                <p style="margin-top: 12px;">Only authorized members of the TreeLov team can access necessary information for operations.</p>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="cta-section">
+            <h3>Questions About Your Privacy?</h3>
+            <p>We're here to help. Feel free to reach out if you have any concerns.</p>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <div class="footer-divider"></div>
+            <p>© 2025 TreeLov. All rights reserved.</p>
+            <p style="margin-top: 8px; font-size: 13px;">Built with 🌱 for a greener tomorrow</p>
+        </div>
+    </div>
+
+    <script>
+        // Set current date
+        const months = ['January', 'February', 'March', 'April', 'May', 'June', 
+                       'July', 'August', 'September', 'October', 'November', 'December'];
+        const now = new Date();
+        const dateStr = `Last updated: ${months[now.getMonth()]} ${now.getDate()}, ${now.getFullYear()}`;
+        document.getElementById('lastUpdated').textContent = dateStr;
+    </script>
+</body>
+</html>
